@@ -1,0 +1,11 @@
+                         Repurchase Accretion Summary (Stock Repurchases EPS Mgmt Replication)                          
+
+N_ACCRETIVE_PRE  N_ACCRETIVE_POST  N_TOTAL  MEAN_PREERROR
+             10                10       10         0.0646
+
+                                           Repurchase Descriptive Statistics                                            
+
+                STAT   N   MEAN  STDDEV
+Net repurchases       10  0.440   0.220
+Repurchased shares    10  0.061   0.019
+

@@ -1,0 +1,13 @@
+                                 RDD Summary: Abnormal Returns Near 50% Vote Threshold                                  
+                                           Cunat et al. (JF 2012) Replication                                           
+
+PASS  N_OBS  MEAN_ALPHA  MEAN_VOTE_SHARE
+   0      3     0.00116          0.47667
+   1      3     0.00079          0.52333
+
+                                 OLS: Effect of Passage on Abnormal Returns (5% window)                                 
+                                           Cunat et al. (JF 2012) Replication                                           
+
+_TYPE_  INTERCEPT      PASS
+PARMS     0.00116  -0.00037
+

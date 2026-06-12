@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_repurchase_eps",
+  "source_file": "Stock repurchases as an earnings management device-2020-11-24.sas",
+  "source_blob_sha": "upstream",
+  "source_commit": "a4c6983bc7dcf04e05baf30a56d7969aa9f95b1d",
+  "tier": "real_data",
+  "notes": "Extracted Step 3 (EPS accretion calculations) and Step 2.2 (%winsor macro invocation) from the stock repurchases earnings management replication. Computes pre/post-buyback EPS, accretive indicator acc1/acc2, AsifEPS counterfactuals, and repurchase descriptive statistics. Mock Compustat quarterly data (fundq shape) substituted for WRDS external libnames."
+}

@@ -1,0 +1,8 @@
+                        Capital Structure Summary Statistics (Lemmon et al. JF 2008 replication)                        
+
+                          STAT    MEAN  MEDIAN     STD
+Book Leverage                   0.1740  0.1800  0.0554
+Market Leverage                 0.1860  0.1900  0.0519
+Log sales                       2.2753  2.3500  0.4074
+Market to book                  1.5113  1.5200  0.2465
+

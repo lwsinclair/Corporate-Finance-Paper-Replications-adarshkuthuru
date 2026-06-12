@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_voting_rdd",
+  "source_file": "Cunat et al (JF 2012) 2020-11-05.sas",
+  "source_blob_sha": "upstream",
+  "source_commit": "a4c6983bc7dcf04e05baf30a56d7969aa9f95b1d",
+  "tier": "real_data",
+  "notes": "Extracted Steps 2.2.1-2.2.2 from Cunat et al. JF 2012 (shareholder voting RDD) replication: expected return calculation using FF3+MOM betas, abnormal return (alpha1) computation, vote percentage window dummies (1/2/5/10%), and OLS regression of passage on abnormal returns. Mock ISS Voting Analytics data substituted for the Stata .dta import and WRDS CRSP/FF libnames."
+}

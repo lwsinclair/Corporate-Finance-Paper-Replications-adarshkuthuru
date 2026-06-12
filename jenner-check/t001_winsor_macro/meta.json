@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_winsor_macro",
+  "source_file": "Lemmon et al. (JF 2008) 2020-09-11.sas",
+  "source_blob_sha": "c988db5266139135b0257af528785a8ef3b61aed",
+  "source_commit": "a4c6983bc7dcf04e05baf30a56d7969aa9f95b1d",
+  "tier": "real_data",
+  "notes": "Extracted local (non-rsubmit) portions from Lemmon et al. JF 2008 replication script. Includes %winsor macro, %ff38 Fama-French industry classification macro, capital structure variable computation (Book_Leverage, Mkt_leverage, Log_sales, Mkt_book), and summary statistics. Mock Compustat-shaped firm data substituted for WRDS external libname."
+}
